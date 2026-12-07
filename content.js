@@ -44,7 +44,7 @@ var CONTENT = {
           { label: 'Software releases',            count: 2 },
           { label: 'Desktop application',          count: 2 },
           { label: 'CAD',                          count: 3 },
-          { label: 'Guides',                       count: 0 },
+          { label: 'Guides',                       count: 1 },
           { label: 'Wiring diagrams',              count: 3 },
           { label: 'Datasheets',                   count: 2 }
         ]
@@ -60,7 +60,7 @@ var CONTENT = {
           { label: 'Software releases',            count: 2 },
           { label: 'Desktop application',          count: 2 },
           { label: 'CAD',                          count: 4 },
-          { label: 'Guides',                       count: 2 },
+          { label: 'Guides',                       count: 3 },
           { label: 'Wiring diagrams',              count: 4 },
           { label: 'Datasheets',                   count: 1 }
         ]
@@ -89,7 +89,7 @@ var CONTENT = {
         p:     'Competitive analysis and benchmarking tools for system evaluation.',
         docTypes: [
           { label: 'User and installation manual', count: 0 },
-          { label: 'Software releases',            count: 2 },
+          { label: 'Software releases',            count: 3 },
           { label: 'Desktop application',          count: 2 },
           { label: 'CAD',                          count: 2 },
           { label: 'Guides',                       count: 3 },
