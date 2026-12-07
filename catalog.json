@@ -33,25 +33,17 @@
       "title": "Sentry CAD data 2026.10",
       "notes": "Sentry 3D CAD data, as published in 2026.10."
     },
-    "sentry-software-4.4-6": {
-      "title": "Sentry system software 4.4-6",
-      "notes": "System software update package (.oscar), version 4.4-6. For: Sentry."
-    },
-    "sentry-software-4.4-8": {
-      "title": "Sentry software 4.4-8",
-      "notes": "System software update package (.oscar), version 4.4-8. For: Sentry."
+    "sentry-software-4.4-14": {
+      "title": "Sentry system software 4.4-14",
+      "notes": "System software update package (.oscar), version 4.4-14. For: Sentry."
     },
     "watchkeeper-cad-2026.10": {
       "title": "Watchkeeper CAD data 2026.10",
       "notes": "Watchkeeper 3D CAD data, as published in 2026.10."
     },
-    "watchkeeper-software-4.4-6": {
-      "title": "Watchkeeper system software 4.4-6",
-      "notes": "System software update package (.oscar), version 4.4-6. For: Watchkeeper."
-    },
-    "watchkeeper-software-4.4-8": {
-      "title": "Watchkeeper software 4.4-8",
-      "notes": "System software update package (.oscar), version 4.4-8. For: Watchkeeper."
+    "watchkeeper-software-4.4-14": {
+      "title": "Watchkeeper system software 4.4-14",
+      "notes": "System software update package (.oscar), version 4.4-14. For: Watchkeeper."
     }
   },
   "files": [
@@ -770,24 +762,14 @@
       "sha256": "427a8489924b5d8c1d5b01ba00bf3b13300e9a960b53564cf0c82a92e4abd00f"
     },
     {
-      "title": "SEA-AI_Sentry_4.4-6.oscar",
+      "title": "SEA-AI_Sentry_4.4-14.oscar",
       "products": {
         "sentry": "software"
       },
-      "release": "sentry-software-4.4-6",
-      "asset": "SEA-AI_Sentry_4.4-6.oscar",
-      "size": 129819768,
-      "sha256": "07344758b85ecdca96405978126a046f62f4733d364812ad7f5a35d3764e7507"
-    },
-    {
-      "title": "SEA-AI_Sentry_4.4-8.oscar",
-      "products": {
-        "sentry": "software"
-      },
-      "release": "sentry-software-4.4-8",
-      "asset": "SEA-AI_Sentry_4.4-8.oscar",
-      "size": 129925544,
-      "sha256": "0e7391d354195c757e33da94b53b38e03234bbbd6dab96cff51fc0af5a89d36b"
+      "release": "sentry-software-4.4-14",
+      "asset": "SEA-AI_Sentry_4.4-14.oscar",
+      "size": 129940344,
+      "sha256": "080360f3ee83eb6839d0c982866f5264f3adcbbd6d288edeb5b61268d8d3f0ee"
     },
     {
       "title": "v10_cam_assy_outer_shape.stp",
@@ -810,24 +792,14 @@
       "sha256": "5730268d2b2b6902e7b71849969fc0868522867b8354bb65a00beb532ce69545"
     },
     {
-      "title": "SEA-AI_WK_4.4-6.oscar",
+      "title": "SEA-AI_WK_4.4-14.oscar",
       "products": {
         "watchkeeper": "software"
       },
-      "release": "watchkeeper-software-4.4-6",
-      "asset": "SEA-AI_WK_4.4-6.oscar",
-      "size": 142048456,
-      "sha256": "4d7bddcd9f066e96b8b18882aeeb3f3bc4d88c98213acda09c1ef75604df9f9f"
-    },
-    {
-      "title": "SEA-AI_WK_4.4-8.oscar",
-      "products": {
-        "watchkeeper": "software"
-      },
-      "release": "watchkeeper-software-4.4-8",
-      "asset": "SEA-AI_WK_4.4-8.oscar",
-      "size": 142160312,
-      "sha256": "db09d4160864edaec6f1eed2bc3b653af0f712d5537702f2ee09e2940411ea6d"
+      "release": "watchkeeper-software-4.4-14",
+      "asset": "SEA-AI_WK_4.4-14.oscar",
+      "size": 142158456,
+      "sha256": "a01a38fb3088e57dbfd14f6f17f8cda1ca35c3e8be190a219de0abf4f4147a89"
     }
   ]
 }

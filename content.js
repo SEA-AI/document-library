@@ -41,7 +41,7 @@ var CONTENT = {
         p:     'Compact fixed-mount EO/IR system for navigation safety and close-range detection.',
         docTypes: [
           { label: 'User and installation manual', count: 7 },
-          { label: 'Software releases',            count: 2 },
+          { label: 'Software releases',            count: 1 },
           { label: 'Desktop application',          count: 2 },
           { label: 'CAD',                          count: 3 },
           { label: 'Guides',                       count: 1 },
@@ -57,7 +57,7 @@ var CONTENT = {
         p:     'Full-perimeter EO/IR surveillance with AI auto-track and optical zoom capabilities.',
         docTypes: [
           { label: 'User and installation manual', count: 7 },
-          { label: 'Software releases',            count: 2 },
+          { label: 'Software releases',            count: 1 },
           { label: 'Desktop application',          count: 2 },
           { label: 'CAD',                          count: 4 },
           { label: 'Guides',                       count: 3 },
