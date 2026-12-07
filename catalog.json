@@ -21,6 +21,10 @@
       "title": "Offshore CAD data 2026.10",
       "notes": "Offshore 3D CAD data, as published in 2026.10."
     },
+    "sailing-software-7.3.1": {
+      "title": "Sailing system software 7.3.1 (legacy)",
+      "notes": "System software update package (.oscar), version 7.3.1 (legacy). For: Competition."
+    },
     "sailing-software-7.3.2": {
       "title": "Sailing system software 7.3.2 (legacy)",
       "notes": "System software update package (.oscar), version 7.3.2 (legacy). For: Competition."
@@ -723,6 +727,16 @@
       "asset": "Offshore.3D.CAD.zip",
       "size": 13184504,
       "sha256": "801b578f3ef397b0c6a543bd406d46e709f61f7aebb6f5c37398bc4fefb93fb3"
+    },
+    {
+      "title": "SEA-AI_Sailing_7.3.1.oscar",
+      "products": {
+        "competition": "software"
+      },
+      "release": "sailing-software-7.3.1",
+      "asset": "SEA-AI_Sailing_7.3.1.oscar",
+      "size": 88083480,
+      "sha256": "6bf2f314d4d4b17c7f27df4cfaacaf8afa87e0fcc73fef09050a332b311ddccb"
     },
     {
       "title": "SEA-AI_Sailing_7.3.2.oscar",
