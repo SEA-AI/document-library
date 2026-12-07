@@ -76,6 +76,9 @@ def check_catalog(catalog: dict) -> list[str]:
         for product in entry["products"]:
             if product not in catalog["products"]:
                 errors.append(f"{name}: unknown product '{product}'")
+        for product in entry.get("notes", {}):
+            if product not in entry["products"]:
+                errors.append(f"{name}: note for '{product}', which does not list this file")
         expected = expected_category(entry)
         for product, category in entry["products"].items():
             if expected and category != expected:

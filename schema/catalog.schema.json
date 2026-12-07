@@ -53,6 +53,12 @@
             "type": "string",
             "pattern": "^[^\\s/#?%]+$"
           },
+          "notes": {
+            "description": "Optional short note shown under the file on a product page: product id -> text.",
+            "type": "object",
+            "minProperties": 1,
+            "additionalProperties": { "type": "string", "minLength": 1, "maxLength": 80 }
+          },
           "size": { "type": "integer", "minimum": 1 },
           "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
         },

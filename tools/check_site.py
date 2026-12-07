@@ -100,7 +100,8 @@ def main() -> int:
               showFileListModal(p, s.id);
               document.querySelectorAll('a.file-link').forEach(a =>
                 out.push({p, s: s.id, t: a.closest('[data-type]').dataset.type, name: a.dataset.title,
-                          href: a.href, target: a.target}));
+                          href: a.href, target: a.target,
+                          note: (a.parentElement.querySelector('.file-note') || {}).textContent || ''}));
             }
           closeFileListModal(); return out; }""")
         carded = page.evaluate("ids => ids.filter(id => document.querySelector('#' + id + ' .doc-type-link'))",
@@ -115,6 +116,12 @@ def main() -> int:
         print(f"Listings: {len(links)} shown, {len(want)} in catalog, identical: {got == want}")
         if got != want:
             failures.append(f"listings differ: missing {sorted(want - got)[:3]}, extra {sorted(got - want)[:3]}")
+
+        shown_notes = {(l["p"], l["name"]): l["note"] for l in links if l["note"]}
+        want_notes = {(p, f["title"]): n for f in catalog["files"] for p, n in f.get("notes", {}).items()}
+        print(f"Notes: {len(shown_notes)} shown, {len(want_notes)} in catalog, identical: {shown_notes == want_notes}")
+        if shown_notes != want_notes:
+            failures.append(f"notes differ: shown {shown_notes}, catalog {want_notes}")
 
         checked: dict[str, bool] = {}
         for link in links:

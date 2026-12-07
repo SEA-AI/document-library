@@ -741,6 +741,9 @@
         "offshore": "software",
         "competition": "software"
       },
+      "notes": {
+        "competition": "Not compatible with legacy Advanced systems."
+      },
       "release": "sailing-software-8.0.1",
       "asset": "SEA-AI_Sailing_8.0.1.oscar",
       "size": 103391096,
