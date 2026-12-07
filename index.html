@@ -2001,6 +2001,19 @@
     .file-link:hover {
       text-decoration: underline;
     }
+    .file-main {
+      flex: 1;
+      min-width: 0;
+    }
+    .file-main .file-link {
+      display: block;
+    }
+    .file-note {
+      display: block;
+      margin-top: 2px;
+      font-size: 13px;
+      color: #666;
+    }
     .file-size {
       font-size: 12px;
       color: #999;
@@ -2517,6 +2530,7 @@
                 size: item.size || 0,
                 extension: item.extension,          // Preserve extension for file type detection
                 viewable: item.viewable,             // Preserve viewable property for link behavior
+                note: item.note || '',
                 folder_link: item.folder_link       // Preserve folder_link if present
               };
             });
@@ -2604,6 +2618,7 @@
             extension: extension,
             viewable: !!file.path && VIEWABLE[extension] === true,
             size: file.size,
+            note: (file.notes || {})[productId] || '',
             key: sortKey(file)
           });
           types[type].count++;
@@ -3157,8 +3172,12 @@
         var meta = [item.extension.toUpperCase(), item.size ? formatFileSize(item.size) : ''].filter(Boolean).join(' · ');
         // Documents (PDF, images, text) open in a new tab; software and CAD download.
         var linkAttrs = item.viewable ? ' target="_blank" rel="noopener"' : '';
-        return '<li class="file-item">' + (item.viewable ? DOC_ICON : DOWNLOAD_ICON) +
-          '<a href="' + item.url + '"' + linkAttrs + ' class="file-link" data-title="' + name + '" title="' + name + '">' + shown + '</a>' +
+        var link = '<a href="' + item.url + '"' + linkAttrs + ' class="file-link" data-title="' + name + '" title="' + name + '">' + shown + '</a>';
+        if (item.note) {
+          var note = item.note.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          link = '<div class="file-main">' + link + '<span class="file-note">' + note + '</span></div>';
+        }
+        return '<li class="file-item">' + (item.viewable ? DOC_ICON : DOWNLOAD_ICON) + link +
           '<span class="file-size">' + meta + '</span></li>';
       }).join('') + '</ul>';
     });

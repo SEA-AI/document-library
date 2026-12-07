@@ -46,8 +46,11 @@ def render(catalog: dict, product: str) -> str:
 
     def link(e: dict) -> str:
         if "path" in e:
-            return f"[{e['title']}]({quote('../../' + e['path'])})"
-        return f"[{e['title']}]({base}/download/{e['release']}/{quote(e['asset'])})"
+            text = f"[{e['title']}]({quote('../../' + e['path'])})"
+        else:
+            text = f"[{e['title']}]({base}/download/{e['release']}/{quote(e['asset'])})"
+        note = e.get("notes", {}).get(product)
+        return f"{text}<br>*{note}*" if note else text
 
     def release(e: dict) -> str:
         return f"[{catalog['releases'][e['release']]['title']}]({base}/tag/{e['release']})"
