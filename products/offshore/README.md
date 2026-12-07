@@ -6,6 +6,7 @@
 | File | Release |
 |---|---|
 | [SEA-AI_Sailing_8.0.1.oscar](https://github.com/SEA-AI/document-library/releases/download/sailing-software-8.0.1/SEA-AI_Sailing_8.0.1.oscar) | [Sailing system software 8.0.1](https://github.com/SEA-AI/document-library/releases/tag/sailing-software-8.0.1) |
+| [SEA-AI_Sailing_7.3.2.oscar](https://github.com/SEA-AI/document-library/releases/download/sailing-software-7.3.2/SEA-AI_Sailing_7.3.2.oscar) | [Sailing system software 7.3.2 (legacy)](https://github.com/SEA-AI/document-library/releases/tag/sailing-software-7.3.2) |
 
 ## Desktop application
 

@@ -23,7 +23,7 @@
     },
     "sailing-software-7.3.2": {
       "title": "Sailing system software 7.3.2 (legacy)",
-      "notes": "System software update package (.oscar), version 7.3.2 (legacy). For: Competition."
+      "notes": "System software update package (.oscar), version 7.3.2 (legacy). For: Offshore, Competition."
     },
     "sailing-software-8.0.1": {
       "title": "Sailing system software 8.0.1",
@@ -727,6 +727,7 @@
     {
       "title": "SEA-AI_Sailing_7.3.2.oscar",
       "products": {
+        "offshore": "software",
         "competition": "software"
       },
       "release": "sailing-software-7.3.2",

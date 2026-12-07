@@ -105,7 +105,7 @@ var CONTENT = {
         p:     'Marine and offshore operations platform for extended deployment scenarios.',
         docTypes: [
           { label: 'User and installation manual', count: 0 },
-          { label: 'Software releases',            count: 1 },
+          { label: 'Software releases',            count: 2 },
           { label: 'Desktop application',          count: 2 },
           { label: 'CAD',                          count: 4 },
           { label: 'Guides',                       count: 5 },
