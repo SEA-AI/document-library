@@ -89,7 +89,7 @@ var CONTENT = {
         p:     'Competitive analysis and benchmarking tools for system evaluation.',
         docTypes: [
           { label: 'User and installation manual', count: 0 },
-          { label: 'Software releases',            count: 3 },
+          { label: 'Software releases',            count: 2 },
           { label: 'Desktop application',          count: 2 },
           { label: 'CAD',                          count: 2 },
           { label: 'Guides',                       count: 3 },
